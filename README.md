@@ -2,7 +2,9 @@
 
 Converse com o Claude sobre o seu dinheiro de verdade: saldos, extratos, faturas de cartão, investimentos e empréstimos de todos os seus bancos, pelo **Open Finance**.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMateusSchulz%2Ffinancas-claude-mcp&project-name=financas-mcp&repository-name=financas-mcp&env=PLUGGY_CLIENT_ID,PLUGGY_CLIENT_SECRET,MCP_BEARER_TOKEN,PLUGGY_ITEM_IDS&envDescription=Client%20ID%20e%20Client%20Secret%20da%20Pluggy%2C%20o%20token%20gerado%20para%20o%20conector%20e%20os%20Item%20IDs%20dos%20seus%20bancos%20separados%20por%20v%C3%ADrgula.&envLink=https%3A%2F%2Fgithub.com%2FMateusSchulz%2Ffinancas-claude-mcp%23campos-pedidos-pela-vercel)
+**Guia completo, com o gerador de token: [financas.mschulz.dev](https://financas.mschulz.dev)**
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMateusSchulz%2Ffinancas-claude-mcp&project-name=financas-mcp&repository-name=financas-mcp&env=PLUGGY_CLIENT_ID,PLUGGY_CLIENT_SECRET,MCP_BEARER_TOKEN,PLUGGY_ITEM_IDS&envDescription=Client%20ID%20e%20Client%20Secret%20da%20Pluggy%2C%20o%20token%20gerado%20para%20o%20conector%20e%20os%20Item%20IDs%20dos%20seus%20bancos%20separados%20por%20v%C3%ADrgula.&envLink=https%3A%2F%2Ffinancas.mschulz.dev%2F%23passo-a-passo)
 
 - **Não precisa programar.** Tudo é feito clicando, em telas da Pluggy, da Vercel e do Claude. Sem terminal.
 - **Só leitura.** Não existe PIX, transferência nem pagamento. O Claude consegue ver, nunca mexer.
@@ -57,7 +59,7 @@ Use um computador com navegador. Tenha à mão os apps dos seus bancos no celula
 
 O token é a "senha" que o Claude usa para falar com o seu servidor.
 
-- **Mais fácil:** abra o [Gerador de token](https://claude.ai/artifact/Ubd1tBER9XgUv15Bh2dd7T). Ele cria a chave no seu navegador (nada é enviado) e mostra duas linhas prontas: **Para a Vercel** e **Para o Claude**.
+- **Mais fácil:** abra o [Gerador de token](https://financas.mschulz.dev/#gerador-de-token). Ele cria a chave no seu navegador (nada é enviado) e mostra duas linhas prontas: **Para a Vercel** e **Para o Claude**.
 - **Ou:** gere no seu gerenciador de senhas uma senha aleatória de **48 caracteres, só letras e números**. No Claude, você vai usar `Bearer ` + essa senha.
 
 Guarde o token no gerenciador de senhas antes de seguir.
