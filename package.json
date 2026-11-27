@@ -1,0 +1,20 @@
+{
+  "name": "financas-claude-mcp",
+  "private": true,
+  "type": "module",
+  "description": "Adaptador Vercel para o pluggy-mcp-server (somente leitura).",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "postinstall": "tsc -p node_modules/pluggy-mcp-server/tsconfig.build.json"
+  },
+  "dependencies": {
+    "pluggy-mcp-server": "github:brunopedrazza/pluggy-mcp-server#946f2eef89c5474da830d65cc66cc38ccc1a8e32",
+    "@modelcontextprotocol/server": "2.0.0",
+    "pluggy-sdk": "0.90.0",
+    "zod": "4.4.3",
+    "typescript": "5.9.3",
+    "@types/node": "22.20.1"
+  }
+}
