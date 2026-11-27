@@ -19,33 +19,12 @@ Exemplos do que dá para perguntar depois:
 
 ## Como funciona
 
-```mermaid
-flowchart LR
-    bancos["🏦 Seus bancos<br/>contas, cartões, investimentos"]
-    subgraph pluggy ["Pluggy"]
-        direction LR
-        meu["📲 Meu Pluggy<br/>você autoriza aqui"]
-        api["🔌 API da Pluggy"]
-        meu --> api
-    end
-    subgraph vercel ["Sua conta na Vercel"]
-        servidor["🖥️ Seu servidor<br/>somente leitura"]
-    end
-    claude["💬 Claude<br/>você pergunta aqui"]
-
-    bancos -->|"Open Finance"| meu
-    api -->|"Client ID e Secret"| servidor
-    servidor -->|"🔒 token"| claude
-
-    classDef banco fill:#e6f1fb,stroke:#185fa5,color:#0c447c
-    classDef plug fill:#e1f5ee,stroke:#0f6e56,color:#085041
-    classDef srv fill:#f1efe8,stroke:#444441,color:#2c2c2a
-    classDef cl fill:#faece7,stroke:#993c1d,color:#712b13
-    class bancos banco
-    class meu,api plug
-    class servidor srv
-    class claude cl
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/fluxo-escuro.svg">
+    <img src="docs/fluxo-claro.svg" width="680" alt="O caminho dos dados: seus bancos, Pluggy, seu servidor na sua Vercel e Claude. No dia a dia: você pergunta, seu servidor lê seus bancos e a resposta vem com dados reais.">
+  </picture>
+</p>
 
 1. Você autoriza seus bancos no **Meu Pluggy** (o mesmo Open Finance que outros apps usam).
 2. O botão acima publica **um servidor só seu** na Vercel, copiando este repositório para a **sua** conta do GitHub.
